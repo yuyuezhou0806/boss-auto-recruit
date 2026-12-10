@@ -1,0 +1,7 @@
+{
+  "_说明": "示例文件，不要直接用。运行 python scripts/setup_check.py 会在 scripts/ 下生成 config.json，那才是给本机用的。手写或从别人机器复制过来的句柄、路径一律不可信。",
+  "hwnd": 1234567,
+  "screen": [1920, 1080],
+  "download_dir": "C:/Users/you/Downloads",
+  "candidates_dir": "C:/Users/you/recruit/候选人"
+}

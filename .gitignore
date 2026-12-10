@@ -1,0 +1,33 @@
+# 本机配置（由 setup_check.py 生成，含本机窗口句柄和路径）
+config.json
+scripts/config.json
+
+# 候选人数据：简历、截图、日志、台账
+候选人/
+records/
+_screens/
+*.log
+*.jsonl
+
+# 简历与附件（避免误提交个人信息）
+*.pdf
+*.doc
+*.docx
+
+# 截图
+shot*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
